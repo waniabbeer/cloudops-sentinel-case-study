@@ -2,6 +2,8 @@
 
 ## System Overview and Security Boundaries
 
+![CloudOps Sentinel Complete Architecture](./architecture-diagram.jpg)
+
 The diagram below shows all runtime components and data flows of **CloudOps Sentinel**, along with the target security boundaries where **Sign-In** and **Sensitive-Data Masking** happen.
 
 > **Implementation Status Note:** The core FastAPI application, ingestion pipeline, LangGraph Self-RAG workflow, Pinecone retrieval, Tavily web fallback, and SQLite persistence/auditing are implemented and verified. **Sign-In (Authentication)** and **Sensitive-Data Masking (PII/Secret Redaction)** are **not yet implemented in code** and are explicitly labeled below as **Planned Security Boundaries** to show their exact architectural placement.
